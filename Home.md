@@ -8,7 +8,7 @@
 
 **Class ID : "2"**
 
-**Wiki link :**
+**Wiki link :** https://github.com/ratnavalli24/ICP-7/wiki
 
 **TASK:**
 
